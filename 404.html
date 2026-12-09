@@ -3,23 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Página no encontrada | Web Optimización</title>
+  <title>Página no encontrada / Page not found | Web Optimización</title>
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#0c4a3e">
-  <!-- Estilos dentro de la página: un 404 puede aparecer en cualquier carpeta y las rutas relativas fallarían. -->
+  <meta name="theme-color" content="#2733f0">
+  <!-- Estilos dentro de la página: un 404 puede aparecer en cualquier carpeta y las rutas relativas fallarían.
+       Muestra los dos idiomas porque no se sabe desde cuál llega el visitante. -->
   <style>
-    body { margin: 0; min-height: 100vh; display: grid; place-content: center start; padding: 2rem max(1.25rem, 8vw); box-sizing: border-box; background: #0c4a3e; color: #fff; font: 1.125rem/1.6 system-ui, sans-serif; }
-    h1 { margin: 0; max-width: 16ch; font: 700 clamp(2.5rem, 8vw, 4.5rem)/1.05 Bahnschrift, "DIN Alternate", "Roboto Condensed", sans-serif; }
+    @font-face { font-family: Gabarito; src: url(/fuentes/gabarito.woff2) format("woff2"); font-weight: 400 900; font-display: swap; }
+    body { margin: 0; min-height: 100vh; display: grid; place-content: center start; padding: 2rem max(1.25rem, 8vw); box-sizing: border-box; background: #2733f0; color: #fff; font: 1.125rem/1.6 Gabarito, system-ui, sans-serif; }
+    main { display: grid; gap: 3.5rem; }
+    h1, h2 { margin: 0; max-width: 16ch; font-weight: 800; line-height: 1; letter-spacing: -.02em; font-size: clamp(2.5rem, 7vw, 4.5rem); }
     p { max-width: 34em; }
-    a { display: inline-block; padding: .85rem 1.4rem; border-radius: 6px; background: #ffcf33; color: #07332b; font-weight: 700; text-decoration: none; }
+    a { display: inline-block; padding: .85rem 1.6rem; border-radius: 99px; background: #ff8347; color: #0d1050; font-weight: 700; text-decoration: none; }
     a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
   </style>
 </head>
 <body>
   <main>
-    <h1>Esta página no existe</h1>
-    <p>Puede que la dirección esté mal escrita o que la página se haya movido. Desde el inicio puedes llegar a todo lo demás.</p>
-    <a href="/">Ir al inicio</a>
+    <section>
+      <h1>Esta página no existe</h1>
+      <p>Puede que la dirección esté mal escrita o que la página se haya movido.</p>
+      <a href="/">Ir al inicio</a>
+    </section>
+    <section lang="en">
+      <h2>This page doesn’t exist</h2>
+      <p>The address may be misspelled, or the page may have moved.</p>
+      <a href="/en/">Go to the home page</a>
+    </section>
   </main>
 </body>
 </html>
