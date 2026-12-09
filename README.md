@@ -20,8 +20,7 @@ Estos datos son provisionales. Búscalos y cámbialos **en los dos idiomas**:
 | `https://web-optimizacion.vercel.app` | Tu dominio, cuando lo tengas | `index.html`, `en/index.html`, `robots.txt`, `sitemap.xml` |
 | `hola@example.com` | Tu correo | `index.html`, `en/index.html`, `privacidad.html`, `en/privacy.html`, `js/main.js` |
 | `TU_ID` en `formspree.io/f/TU_ID` | El código de tu formulario | `index.html`, `en/index.html` (no lo cambies en `js/main.js`) |
-| `Web Optimización` | El nombre de tu negocio | Todos los `.html` y las imágenes `img/compartir-*.png` |
-| Opiniones con la etiqueta "Ejemplo" o "Sample" | Opiniones reales y con permiso, o borra la lista | `index.html`, `en/index.html` |
+| `Web Optimización` | El nombre de tu negocio | Todos los `.html`, `img/compartir-*.png` y `marca/logo-*.svg` |
 | Textos entre `[corchetes]` | Tus datos legales | `privacidad.html`, `en/privacy.html` |
 
 Comprueba también que puedes cumplir lo que la página promete: plazo de 5 a 10 días laborables, copia de seguridad previa
@@ -31,17 +30,27 @@ e informe de antes y después.
 
 - `index.html` y `en/index.html`: la página en español y en inglés, con sus metadatos y datos estructurados.
 - `css/estilos.css`: estilos. Los colores y las letras están al principio.
-- `js/main.js`: menú móvil, comparador, cálculo de la inversión y formulario. Los mensajes de cada idioma están al principio.
+- `js/main.js`: menú móvil, animaciones, comparador, simulación de carga, cálculo de la inversión y formulario. Los mensajes de cada idioma están al principio.
 - `privacidad.html` y `en/privacy.html`: borrador de la política de privacidad.
 - `404.html`: página de error, con los dos idiomas.
 - `vercel.json`: añade la barra final a las direcciones (`/en` pasa a `/en/`).
-- `img/`: icono, ilustraciones e imágenes para redes sociales.
+- `img/`: iconos e imágenes para redes sociales.
+- `marca/`: logo en color y en blanco, y símbolo para perfiles (`simbolo-512.png`).
 - `fuentes/`: letra Gabarito y su licencia libre (OFL).
 
 ### Idiomas
 
 Cada idioma es una página propia, para que Google pueda mostrar las dos. Si cambias un texto, cámbialo en ambas.
 La solicitud incluye el campo `idioma` (`es` o `en`), así sabes en qué idioma responder.
+
+## Marca
+
+- **Símbolo:** una W cuya segunda mitad es un ✓. De roto a arreglado, en una sola letra. El ✓ siempre va en naranja.
+- **Lema:** "Tu web, arreglada." / "Your website, fixed."
+- **Colores:** azul `#2733f0`, tinta `#0d1050`, naranja `#ff8347` y hielo `#e9edff`. El rosa y las flores son de la floristería de ejemplo, no de la marca.
+- **Letra:** Gabarito, en peso 800 para titulares.
+- **Tono:** frases cortas y palabras normales. Si un término técnico no ayuda al cliente, no va.
+- **Uso del logo:** `logo-color.svg` sobre fondo claro y `logo-blanco.svg` sobre azul o tinta. No cambies sus colores ni lo inclines.
 
 ## Despliegue
 
@@ -90,9 +99,10 @@ Al terminar, mide la página en [PageSpeed Insights](https://pagespeed.web.dev).
 
 - **La portada enseña el servicio.** El visitante arrastra el comparador y ve la misma web, inventada, antes y después.
 - **El precio es lo más grande de la oferta**, junto a la lista de lo que incluye.
-- **Cada color tiene una función:** azul para la marca, naranja para las acciones y rosa de apoyo.
-- **Cada problema tiene su dibujo**, para reconocerlo sin leer.
-- **Poco movimiento:** un barrido del comparador al cargar y tres detalles al desplazarse. Se desactiva si el visitante prefiere menos animación.
+- **Cada color tiene una función:** azul para la marca y naranja para el ✓ y las acciones.
+- **Cada problema tiene su dibujo**, que pasa de roto a arreglado. El visitante puede volver a verlo con un interruptor.
+- **La simulación de carga dura lo que dice:** 8,2 y 1,9 segundos reales. Es un ejemplo y así se indica.
+- **El movimiento cuenta una sola idea, de roto a arreglado.** Cada animación empieza cuando el visitante llega a ella y se desactiva si prefiere menos movimiento.
 
 ### Textos y conversión
 
@@ -100,7 +110,7 @@ Al terminar, mide la página en [PageSpeed Insights](https://pagespeed.web.dev).
 - Los botones del paquete y de los servicios dejan marcada esa opción en el formulario.
 - El cálculo de la inversión usa la cifra del propio visitante, sin prometer resultados.
 - Las preguntas frecuentes responden a las dudas incómodas: si sube el precio, si hace falta más trabajo y si se garantiza el primer puesto.
-- No hay cifras de clientes, valoraciones ni urgencias inventadas.
+- No hay opiniones, cifras de clientes ni urgencias inventadas. Cuando tengas opiniones reales y con permiso, añádelas después de la simulación de carga.
 
 ### SEO técnico
 
