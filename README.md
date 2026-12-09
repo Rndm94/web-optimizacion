@@ -17,7 +17,7 @@ Estos datos son provisionales. Búscalos y cámbialos **en los dos idiomas**:
 
 | Busca | Cámbialo por | Dónde está |
 |---|---|---|
-| `https://www.example.com` | Tu dominio | `index.html`, `en/index.html`, `robots.txt`, `sitemap.xml` |
+| `https://web-optimizacion.vercel.app` | Tu dominio, cuando lo tengas | `index.html`, `en/index.html`, `robots.txt`, `sitemap.xml` |
 | `hola@example.com` | Tu correo | `index.html`, `en/index.html`, `privacidad.html`, `en/privacy.html`, `js/main.js` |
 | `TU_ID` en `formspree.io/f/TU_ID` | El código de tu formulario | `index.html`, `en/index.html` (no lo cambies en `js/main.js`) |
 | `Web Optimización` | El nombre de tu negocio | Todos los `.html` y las imágenes `img/compartir-*.png` |
@@ -34,6 +34,7 @@ e informe de antes y después.
 - `js/main.js`: menú móvil, comparador, cálculo de la inversión y formulario. Los mensajes de cada idioma están al principio.
 - `privacidad.html` y `en/privacy.html`: borrador de la política de privacidad.
 - `404.html`: página de error, con los dos idiomas.
+- `vercel.json`: añade la barra final a las direcciones (`/en` pasa a `/en/`).
 - `img/`: icono, ilustraciones e imágenes para redes sociales.
 - `fuentes/`: letra Gabarito y su licencia libre (OFL).
 
@@ -55,9 +56,10 @@ Sirve cualquier otro servicio que acepte un `POST` de formulario y responda con 
 
 ### 2. Hosting
 
-1. En [Netlify](https://www.netlify.com), importa este repositorio desde GitHub.
-2. Deja vacío el comando de compilación y pon `.` como carpeta de publicación.
-3. Publica. Cada cambio en `main` se publicará solo.
+La web está publicada en Vercel: https://web-optimizacion.vercel.app. Para que cada cambio en `main` se publique solo:
+
+1. En https://github.com/apps/vercel, da acceso a este repositorio.
+2. En el proyecto de Vercel, conecta el repositorio en "Settings", "Git". No necesita comando de compilación.
 
 La página debe estar en la raíz del dominio: el enlace de `404.html` apunta a `/`.
 
